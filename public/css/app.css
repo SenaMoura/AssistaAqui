@@ -1,0 +1,514 @@
+/* AssistaAqui — estilo próprio por cima do Bulma 1.0.4 (sem JavaScript) */
+
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/inter.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Bebas Neue";
+    src: url("../fonts/bebas-neue.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+
+/* ---------- Paleta ---------- */
+
+/* :root[data-theme=dark] ganha do [data-theme=dark] do Bulma por especificidade */
+:root[data-theme=dark] {
+    --preto: #0b0b10;
+    --preto-2: #16161f;
+    --cinza: #a3a3b2;
+    --texto: #f2f2f5;
+    --azul: #3d73ff;
+    --amarelo: #ffc72c;
+    --laranja: #ff7a00;
+
+    --bulma-primary-h: 29deg;
+    --bulma-primary-s: 100%;
+    --bulma-primary-l: 50%;
+    --bulma-link-h: 224deg;
+    --bulma-link-s: 100%;
+    --bulma-link-l: 62%;
+
+    --bulma-family-primary: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+    --bulma-radius: 4px;
+    --bulma-body-background-color: var(--preto);
+    --bulma-body-color: var(--texto);
+
+    --altura-navegacao: 4.5rem;
+    --margem-lateral: clamp(1rem, 4vw, 3.5rem);
+}
+
+html,
+body {
+    background-color: var(--preto);
+    color: var(--texto);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.conteudo {
+    flex: 1;
+}
+
+:focus-visible {
+    outline: 3px solid var(--azul);
+    outline-offset: 3px;
+}
+
+/* Bulma usa texto claro sobre o laranja; escuro dá mais contraste */
+.button.is-primary,
+.tag.is-primary {
+    color: var(--preto);
+    font-weight: 700;
+}
+
+.botao-translucido {
+    background-color: rgb(110 110 130 / 0.55);
+    border: none;
+    color: var(--texto);
+}
+
+.botao-translucido:hover {
+    background-color: rgb(110 110 130 / 0.8);
+    color: var(--texto);
+}
+
+/* ---------- Navegação ---------- */
+
+.navegacao {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 30;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 2rem;
+    min-height: var(--altura-navegacao);
+    padding: 0.75rem var(--margem-lateral);
+    background: linear-gradient(to bottom, rgb(11 11 16 / 0.95) 10%, rgb(11 11 16 / 0));
+}
+
+.navegacao-marca {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 1.9rem;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    color: var(--laranja);
+}
+
+.navegacao-marca:hover {
+    color: var(--amarelo);
+}
+
+.navegacao-links {
+    display: flex;
+    gap: 1.25rem;
+}
+
+.navegacao-links a {
+    color: var(--texto);
+    font-size: 0.95rem;
+}
+
+.navegacao-links a:hover {
+    color: var(--cinza);
+}
+
+.navegacao-links a.ativo {
+    color: var(--amarelo);
+    font-weight: 700;
+}
+
+.navegacao-busca {
+    margin-left: auto;
+    width: min(100%, 22rem);
+}
+
+.navegacao-busca .field {
+    margin: 0;
+}
+
+.navegacao-busca .input {
+    background-color: rgb(0 0 0 / 0.6);
+    border-color: rgb(255 255 255 / 0.35);
+}
+
+/* ---------- Banner de destaque ---------- */
+
+.destaque {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: 72vh;
+    padding: calc(var(--altura-navegacao) + 2rem) var(--margem-lateral) 3.5rem;
+    overflow: hidden;
+    /* sem isso a imagem de z-index negativo vai para trás do fundo do body */
+    isolation: isolate;
+}
+
+.destaque-imagem {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.destaque::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        linear-gradient(to top, var(--preto) 0%, rgb(11 11 16 / 0) 45%),
+        linear-gradient(to right, rgb(11 11 16 / 0.92) 0%, rgb(11 11 16 / 0.35) 55%, rgb(11 11 16 / 0) 100%);
+}
+
+.destaque-conteudo {
+    max-width: 38rem;
+}
+
+.destaque-nome {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    line-height: 0.95;
+    letter-spacing: 0.02em;
+    color: var(--texto);
+    text-shadow: 0 2px 12px rgb(0 0 0 / 0.6);
+}
+
+.destaque-sinopse {
+    margin: 0.75rem 0 1.5rem;
+    font-size: 1.1rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.info-titulo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem 0.9rem;
+    margin-top: 0.75rem;
+    color: var(--cinza);
+}
+
+.classificacao {
+    padding: 0 0.45rem;
+    border: 1px solid var(--amarelo);
+    border-radius: 3px;
+    color: var(--amarelo);
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+/* ---------- Fileiras roláveis ---------- */
+
+.fileiras {
+    position: relative;
+    margin-top: -4rem;
+    padding-bottom: 3rem;
+}
+
+.fileiras.sem-destaque {
+    margin-top: 0;
+    padding-top: calc(var(--altura-navegacao) + 1.5rem);
+}
+
+.fileira {
+    margin-top: 2rem;
+}
+
+.fileira-nome {
+    padding: 0 var(--margem-lateral);
+    margin-bottom: 0.4rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--texto);
+}
+
+.trilho {
+    display: flex;
+    gap: 0.6rem;
+    padding: 1.25rem var(--margem-lateral);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--margem-lateral);
+    scrollbar-width: thin;
+    scrollbar-color: var(--laranja) transparent;
+}
+
+/* ---------- Card de título ---------- */
+
+.card-titulo {
+    position: relative;
+    flex: 0 0 clamp(11rem, 21vw, 17rem);
+    aspect-ratio: 16 / 9;
+    border-radius: var(--bulma-radius);
+    overflow: hidden;
+    background-color: var(--preto-2);
+    scroll-snap-align: start;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-titulo-capa {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-titulo-nome,
+.card-titulo-info {
+    position: absolute;
+    left: 0;
+    right: 0;
+    padding: 0.5rem 0.7rem;
+    color: var(--texto);
+}
+
+.card-titulo-nome {
+    bottom: 0;
+    font-weight: 700;
+    background: linear-gradient(to top, rgb(0 0 0 / 0.85), rgb(0 0 0 / 0));
+    transition: bottom 0.25s ease;
+}
+
+.card-titulo-info {
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    background-color: var(--preto-2);
+    transform: translateY(100%);
+    transition: transform 0.25s ease;
+}
+
+.card-titulo-play {
+    display: grid;
+    place-items: center;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;
+    background-color: var(--laranja);
+    color: var(--preto);
+    font-size: 0.7rem;
+}
+
+.card-titulo:hover,
+.card-titulo:focus-visible {
+    z-index: 2;
+    transform: scale(1.08);
+    box-shadow: 0 0 0 2px var(--amarelo), 0 12px 28px rgb(0 0 0 / 0.7);
+    outline: none;
+}
+
+.card-titulo:hover .card-titulo-info,
+.card-titulo:focus-visible .card-titulo-info {
+    transform: translateY(0);
+}
+
+.card-titulo:hover .card-titulo-nome,
+.card-titulo:focus-visible .card-titulo-nome {
+    bottom: 2.6rem;
+}
+
+/* ---------- Busca / filtro (grade) ---------- */
+
+.pagina-resultado {
+    padding: calc(var(--altura-navegacao) + 2rem) var(--margem-lateral) 3rem;
+}
+
+.destaque-texto {
+    color: var(--amarelo);
+}
+
+.grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+    gap: 1.5rem 0.75rem;
+}
+
+.aviso-vazio {
+    padding: 3rem var(--margem-lateral);
+    color: var(--cinza);
+}
+
+/* ---------- Assistir ---------- */
+
+.assistir {
+    padding-top: var(--altura-navegacao);
+    padding-bottom: 3rem;
+}
+
+.botao-voltar {
+    margin: 1rem var(--margem-lateral);
+}
+
+.player {
+    max-width: 80rem;
+    margin: 0 var(--margem-lateral);
+    aspect-ratio: 16 / 9;
+    background-color: #000;
+}
+
+.player video {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.assistir-sobre {
+    padding: 1.75rem var(--margem-lateral) 0;
+}
+
+.assistir-nome {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    margin-bottom: 0.5rem !important;
+}
+
+.assistir-sinopse {
+    max-width: 48rem;
+    margin-top: 1rem;
+}
+
+.episodios {
+    margin-top: 2.5rem;
+}
+
+.abas-temporada {
+    padding: 0 var(--margem-lateral);
+    margin-bottom: 0 !important;
+}
+
+.abas-temporada li.is-active a {
+    border-bottom-color: var(--laranja);
+    color: var(--laranja);
+}
+
+/* ---------- Card de episódio ---------- */
+
+.card-episodio {
+    flex: 0 0 clamp(13rem, 22vw, 18rem);
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: 0.5rem;
+    border-radius: var(--bulma-radius);
+    border: 2px solid transparent;
+    color: var(--texto);
+    scroll-snap-align: start;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.card-episodio:hover {
+    background-color: var(--preto-2);
+    border-color: var(--amarelo);
+    color: var(--texto);
+}
+
+.card-episodio.atual {
+    border-color: var(--laranja);
+    background-color: var(--preto-2);
+}
+
+.card-episodio-imagem {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border-radius: var(--bulma-radius);
+    overflow: hidden;
+    background-color: #000;
+}
+
+.card-episodio-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-episodio-imagem .tag {
+    position: absolute;
+    left: 0.5rem;
+    bottom: 0.5rem;
+}
+
+.card-episodio-nome {
+    font-weight: 700;
+}
+
+.card-episodio-duracao {
+    font-size: 0.85rem;
+    color: var(--cinza);
+}
+
+/* ---------- 404 e rodapé ---------- */
+
+.pagina-erro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: calc(var(--altura-navegacao) + 4rem) var(--margem-lateral) 4rem;
+    text-align: center;
+}
+
+.pagina-erro .title {
+    margin: 0;
+}
+
+.rodape-site {
+    padding: 2rem var(--margem-lateral);
+    color: var(--cinza);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--preto-2);
+}
+
+/* ---------- Celular ---------- */
+
+@media (max-width: 768px) {
+    .navegacao {
+        position: absolute;
+        gap: 0.5rem 1rem;
+    }
+
+    .navegacao-busca {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .destaque {
+        min-height: 55vh;
+        padding-top: 11rem;
+    }
+
+    .fileiras {
+        margin-top: 0;
+    }
+
+    .fileiras.sem-destaque,
+    .pagina-resultado,
+    .assistir,
+    .pagina-erro {
+        padding-top: 10rem;
+    }
+
+    .grade {
+        grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+    }
+}

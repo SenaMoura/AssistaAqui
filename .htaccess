@@ -1,0 +1,11 @@
+# Abrindo http://localhost/AssistaAqui/ no Apache do XAMPP, o navegador é levado para .../public/.
+# Sem isso o Apache lista os arquivos do projeto e deixa o .env (chave secreta) acessível.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Descobre o endereço da pasta do projeto (funciona com qualquer nome de pasta)
+    RewriteCond %{REQUEST_URI}::$1 ^(.*?/)(.*)::\2$
+    RewriteRule ^(.*)$ - [E=BASE:%1]
+
+    RewriteRule ^(.*)$ %{ENV:BASE}public/$1 [R=302,L]
+</IfModule>

@@ -1,0 +1,20 @@
+{
+    "_aviso": "Séries com dados prontos mas ainda NÃO cadastradas (o importador lê só series.json). Para cadastrar: terminar a conversão dos vídeos e mover o bloco para series.json. Cavaleiros: 11 episódios da T1 já convertidos em C:/AssistaAqui-videos/cavaleiros-do-zodiaco/S01 (28/11).",
+    "series": [
+        {
+            "nome": "Os Cavaleiros do Zodíaco",
+            "tipo": "anime",
+            "ano": 1986,
+            "classificacao": "10",
+            "sinopse": "Seiya e outros jovens órfãos treinam em lugares distantes para conquistar as armaduras sagradas dos Cavaleiros de Atena. De volta ao Japão, descobrem que a jovem Saori é a reencarnação da deusa e lutam para protegê-la, enfrentando os Cavaleiros de Prata, as Doze Casas do Santuário e os Guerreiros-Deuses de Asgard.",
+            "temporadas": [
+                { "numero": 1, "manifesto": "C:/AssistaAqui-videos/cavaleiros-do-zodiaco/S01/_manifesto.csv", "padrao_episodio": "/^\\[S\\d+\\.E(?<numero>\\d+)\\] Os Cavaleiros do Zodíaco - (?<nome>.+?) - COMANDOTORRENTSHD\\.NET\\.\\w+$/u" },
+                { "numero": 2, "manifesto": "C:/AssistaAqui-videos/cavaleiros-do-zodiaco/S02/_manifesto.csv", "padrao_episodio": "/^\\[S\\d+\\.E(?<numero>\\d+)\\] Os Cavaleiros do Zodíaco - (?<nome>.+?) - COMANDOTORRENTSHD\\.NET\\.\\w+$/u" },
+                { "numero": 3, "manifesto": "C:/AssistaAqui-videos/cavaleiros-do-zodiaco/S03/_manifesto.csv", "padrao_episodio": "/^\\[S\\d+\\.E(?<numero>\\d+)\\] Os Cavaleiros do Zodíaco - (?<nome>.+?) - COMANDOTORRENTSHD\\.NET\\.\\w+$/u" },
+                { "numero": 4, "manifesto": "C:/AssistaAqui-videos/cavaleiros-do-zodiaco/S04/_manifesto.csv", "padrao_episodio": "/^\\[S\\d+\\.E(?<numero>\\d+)\\] Os Cavaleiros do Zodíaco - (?<nome>.+?) - COMANDOTORRENTSHD\\.NET\\.\\w+$/u" },
+                { "numero": 5, "manifesto": "C:/AssistaAqui-videos/cavaleiros-do-zodiaco/asgard-1/_manifesto.csv", "padrao_episodio": "/S01E(?<numero>\\d+)\\./u" },
+                { "numero": 5, "manifesto": "C:/AssistaAqui-videos/cavaleiros-do-zodiaco/asgard-2/_manifesto.csv", "padrao_episodio": "/S01E(?<numero>\\d+)\\./u" }
+            ]
+        }
+    ]
+}

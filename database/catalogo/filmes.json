@@ -1,0 +1,346 @@
+{
+    "_aviso": "Sinopses e classificações escritas pelo Claude em 28/11/2026 de memória, sem consultar fonte oficial: revisar a classificação etária no site do ClassInd antes de apresentar.",
+    "manifesto": "C:/AssistaAqui-videos/filmes/_manifesto.csv",
+    "raiz_origem": "F:/Movies",
+    "filmes": [
+        {
+            "arquivo": "11 Homens e Um Segredo (dublado).avi",
+            "nome": "Onze Homens e um Segredo",
+            "ano": 2001,
+            "classificacao": "12",
+            "sinopse": "Recém-saído da prisão, Danny Ocean reúne uma equipe de onze especialistas para roubar, na mesma noite, os cofres de três cassinos de Las Vegas que pertencem ao homem que namora sua ex-mulher."
+        },
+        {
+            "arquivo": "12 Homens e Outro Segredo (dublado).avi",
+            "nome": "Doze Homens e Outro Segredo",
+            "ano": 2004,
+            "classificacao": "12",
+            "sinopse": "O dono do cassino roubado descobre quem levou seu dinheiro e dá um prazo para a gangue de Danny Ocean devolver tudo. Para pagar a dívida, eles partem para a Europa atrás de novos golpes, perseguidos por um ladrão rival."
+        },
+        {
+            "arquivo": "13 Homens e Um Novo Segredo (dublado).avi",
+            "nome": "Treze Homens e um Novo Segredo",
+            "ano": 2007,
+            "classificacao": "12",
+            "sinopse": "Quando um empresário trapaceia e quase mata um dos seus, Danny Ocean e a equipe voltam a Las Vegas com um plano ousado: arruinar a inauguração do novo cassino do traidor."
+        },
+        {
+            "arquivo": "A Lenda Do Cavaleiro Sem Cabeça.mkv",
+            "nome": "A Lenda do Cavaleiro Sem Cabeça",
+            "ano": 1999,
+            "classificacao": "14",
+            "sinopse": "Em 1799, o investigador Ichabod Crane é enviado ao vilarejo de Sleepy Hollow para desvendar uma série de decapitações que os moradores atribuem a um cavaleiro fantasma."
+        },
+        {
+            "arquivo": "Alien vs Predador Dublado(2004) [1080p] MHDS\\Alien.vs.Predador.Dublado.2004.720p.BrRip.x264.MHDS.mp4",
+            "nome": "Alien vs. Predador",
+            "ano": 2004,
+            "classificacao": "14",
+            "sinopse": "Uma expedição à Antártida encontra uma pirâmide enterrada no gelo e acaba no meio de um ritual de caça milenar, em que Predadores enfrentam Aliens."
+        },
+        {
+            "arquivo": "Coleção Bourne 2002 - 2016 (1080p)\\A Identidade Bourne 2002 [1080p] WWW.BLUDV.COM\\A.Identidade.Bourne.2002.1080p.BluRay.5.1.x264.DUAL-WWW.BLUDV.COM.mkv",
+            "nome": "A Identidade Bourne",
+            "ano": 2002,
+            "classificacao": "14",
+            "sinopse": "Resgatado no mar sem memória e com duas balas nas costas, um homem descobre que tem habilidades de agente secreto e que alguém muito poderoso quer vê-lo morto."
+        },
+        {
+            "arquivo": "Coleção Bourne 2002 - 2016 (1080p)\\A Supremacia Bourne 2004 [1080p] WWW.BLUDV.COM\\A.Supremacia.Bourne.2004.1080p.BluRay.5.1.x264.DUAL-WWW.BLUDV.COM.mkv",
+            "nome": "A Supremacia Bourne",
+            "ano": 2004,
+            "classificacao": "14",
+            "sinopse": "Jason Bourne tenta viver escondido na Índia, mas é incriminado por uma operação da CIA que deu errado e volta à ativa para descobrir quem armou contra ele."
+        },
+        {
+            "arquivo": "Coleção Bourne 2002 - 2016 (1080p)\\O Ultimato Bourne 2007 [1080p] WWW.BLUDV.COM\\O.Ultimato.Bourne.2007.1080p.BluRay.5.1.x264.DUAL-WWW.BLUDV.COM.mkv",
+            "nome": "O Ultimato Bourne",
+            "ano": 2007,
+            "classificacao": "14",
+            "sinopse": "Caçado pela CIA de Londres a Tânger, Jason Bourne segue as últimas pistas sobre o programa que o transformou em assassino e sobre quem ele era antes disso."
+        },
+        {
+            "arquivo": "Doutor Estranho no Multiverso da Loucura 2022 1080p WEB-DL DUAL 5.1\\Doutor Estranho no Multiverso da Loucura 2022 WEB-DL 1080p DUAL 5.1.mkv",
+            "nome": "Doutor Estranho no Multiverso da Loucura",
+            "ano": 2022,
+            "classificacao": "14",
+            "sinopse": "Stephen Strange protege uma jovem capaz de viajar entre universos e precisa atravessar realidades alternativas cada vez mais perigosas para enfrentar uma ameaça que ele não esperava."
+        },
+        {
+            "arquivo": "Duro de Matar 5 - Um Bom Dia para Morrer (2013) 1080p Dublado\\Duro de Matar 5 - Um Bom Dia para Morrer (2013) 1080p Dublado.mkv",
+            "nome": "Duro de Matar: Um Bom Dia para Morrer",
+            "ano": 2013,
+            "classificacao": "14",
+            "sinopse": "John McClane viaja a Moscou para ajudar o filho preso e descobre que ele é um agente da CIA no meio de uma conspiração. Pai e filho precisam se entender enquanto fogem de explosões."
+        },
+        {
+            "arquivo": "Fim.dos.Dias.1999.Bluray1080p.MemoriadaTV.Mini.mkv",
+            "nome": "Fim dos Dias",
+            "ano": 1999,
+            "classificacao": "16",
+            "sinopse": "Dias antes da virada do milênio, um ex-policial descobre que Satanás está em Nova York à procura de uma jovem e decide protegê-la a qualquer custo."
+        },
+        {
+            "arquivo": "Godzilla II – Rei dos Monstros 2019 [1080p] [BluRay] [DUAL]\\Godzilla.o.Rei.dos.Monstros.2019.1080p.BluRay.x264.DUAL.WWW.COMANDOTORRENTS.COM.mkv",
+            "nome": "Godzilla II: Rei dos Monstros",
+            "ano": 2019,
+            "classificacao": "12",
+            "sinopse": "A agência Monarca enfrenta o despertar de criaturas gigantes como Mothra, Rodan e o temível Ghidorah, enquanto Godzilla luta para continuar sendo o rei dos monstros."
+        },
+        {
+            "arquivo": "Homem-Aranha - Longe de Casa 2019 [1080p] [BluRay]\\Homem-Aranha.Longe.de.Casa.2019.1080p.BluRay.6CH.x264.DUAL-COMANDOTORRENTS.COM.mkv",
+            "nome": "Homem-Aranha: Longe de Casa",
+            "ano": 2019,
+            "classificacao": "12",
+            "sinopse": "Durante uma viagem da escola pela Europa, Peter Parker só queria descansar, mas Nick Fury o convoca para ajudar o misterioso Mysterio a combater criaturas elementais."
+        },
+        {
+            "arquivo": "Homem-Aranha - Sem Volta Para Casa 2022 2160p 4K HDR BluRay DUAL 5.1\\Homem-Aranha - Sem Volta Para Casa 2022 2160p 4K HDR x265 BluRay DUAL 5.1.mkv",
+            "nome": "Homem-Aranha: Sem Volta para Casa",
+            "ano": 2021,
+            "classificacao": "12",
+            "sinopse": "Com sua identidade revelada ao mundo, Peter Parker pede ajuda ao Doutor Estranho para que todos esqueçam quem ele é. O feitiço dá errado e abre as portas do multiverso.",
+            "destaque": true
+        },
+        {
+            "arquivo": "John Wick 3 - Parabellum   1080p\\John.Wick.3.Parabellum.2019.1080p.BluRay.x264.DUAL-WWW.BLUDV.TV.mkv",
+            "nome": "John Wick 3: Parabellum",
+            "ano": 2019,
+            "classificacao": "16",
+            "sinopse": "Excomungado da organização de assassinos e com uma recompensa milionária pela cabeça, John Wick luta pela vida em Nova York e no Marrocos enquanto todos os matadores do mundo vão atrás dele."
+        },
+        {
+            "arquivo": "Logan 2017 [BluRay]\\Logan.2017.1080p.BluRay.x264.DUBLADO-WWW.BLUDV.COM.mp4",
+            "nome": "Logan",
+            "ano": 2017,
+            "classificacao": "16",
+            "sinopse": "Em 2029, um Wolverine envelhecido cuida de um Professor Xavier doente na fronteira do México, até que uma garota com poderes iguais aos dele aparece fugindo de uma corporação."
+        },
+        {
+            "arquivo": "Man of Steel 2013 1080p BluRay x264-Belex - Dual Audio + Legendas.mkv",
+            "nome": "O Homem de Aço",
+            "ano": 2013,
+            "classificacao": "12",
+            "sinopse": "Enviado à Terra quando bebê, Clark Kent cresce escondendo seus poderes. Quando o General Zod chega para transformar o planeta em uma nova Krypton, ele precisa assumir quem é."
+        },
+        {
+            "arquivo": "Mulher-Maravilha 2017 (4K)\\Mulher-Maravilha.2017.2160p.UHD.BluRay.x265.DUAL-WWW.BLUDV.COM.mkv",
+            "nome": "Mulher-Maravilha",
+            "ano": 2017,
+            "classificacao": "12",
+            "sinopse": "Diana, princesa das amazonas, deixa sua ilha escondida depois que um piloto americano cai no mar e conta sobre a guerra no mundo dos homens. Ela parte para a Primeira Guerra Mundial convencida de que pode acabar com ela."
+        },
+        {
+            "arquivo": "O Exterminador do Futuro Destino Sombrio 2020\\O.Exterminador.do.Futuro.Destino.Sombrio..2019.1080p.BRRip.x264-DUAL.mkv",
+            "nome": "O Exterminador do Futuro: Destino Sombrio",
+            "ano": 2019,
+            "classificacao": "16",
+            "sinopse": "Um novo exterminador volta do futuro para matar uma jovem na Cidade do México. Para protegê-la, uma soldado aprimorada se une a Sarah Connor e a um velho T-800."
+        },
+        {
+            "arquivo": "O Grande Mestre 720p D4V1\\O Grande Mestre 2 D4V1.mkv",
+            "nome": "O Grande Mestre 2",
+            "ano": 2010,
+            "classificacao": "14",
+            "sinopse": "Em Hong Kong, o mestre Ip Man tenta abrir sua escola de Wing Chun, enfrenta a resistência dos mestres locais e depois um boxeador britânico que humilha as artes marciais chinesas."
+        },
+        {
+            "arquivo": "O Guia do Mochileiro das Galáxias [2005] - BluRay 1080p Dublado\\O Guia do Mochileiro das Galáxias [2005] - BluRay 1080p Dublado.mp4",
+            "nome": "O Guia do Mochileiro das Galáxias",
+            "ano": 2005,
+            "classificacao": "10",
+            "sinopse": "Segundos antes de a Terra ser destruída para dar lugar a uma via expressa espacial, o inglês Arthur Dent é salvo pelo amigo Ford Prefect, que na verdade é um alienígena. Começa assim uma viagem absurda pelo universo."
+        },
+        {
+            "arquivo": "O Rei Leão 2019 (1080p - BluRay)\\O.Rei.Leao.2019.1080p.BluRay.x264.DUBLADO-WWW.BLUDV.TV.mp4",
+            "nome": "O Rei Leão",
+            "ano": 2019,
+            "classificacao": "10",
+            "sinopse": "O jovem leão Simba foge depois da morte do pai, o rei Mufasa, e cresce longe de casa. Anos depois, precisa voltar para tomar o trono do tio Scar."
+        },
+        {
+            "arquivo": "O.Gigante.de.Ferro.1999.720p.Dublado\\O Gigante de Ferro - -By JefePsb - WOLVERDONFILMES.COM.mp4",
+            "nome": "O Gigante de Ferro",
+            "ano": 1999,
+            "classificacao": "L",
+            "sinopse": "Em 1957, o garoto Hogarth faz amizade com um robô gigante vindo do espaço e tenta escondê-lo de um agente do governo e do exército, que o veem como uma arma."
+        },
+        {
+            "arquivo": "Quadrilogia Missão Impossivel (1996-2011) BDRip 1080p Dublado - The Pirate Filmes\\Missão Impossivel 1 ToTTi9.mp4",
+            "nome": "Missão: Impossível",
+            "ano": 1996,
+            "classificacao": "14",
+            "sinopse": "Depois que uma missão em Praga termina com a equipe morta, o agente Ethan Hunt vira o principal suspeito de traição e precisa descobrir sozinho quem é o verdadeiro espião."
+        },
+        {
+            "arquivo": "Quadrilogia Missão Impossivel (1996-2011) BDRip 1080p Dublado - The Pirate Filmes\\Missão Impossivel 2 ToTTi9.mp4",
+            "nome": "Missão: Impossível 2",
+            "ano": 2000,
+            "classificacao": "14",
+            "sinopse": "Ethan Hunt precisa recuperar um vírus mortal e seu antídoto roubados por um ex-agente, com a ajuda de uma ladra profissional que já teve um romance com o vilão."
+        },
+        {
+            "arquivo": "Quadrilogia Missão Impossivel (1996-2011) BDRip 1080p Dublado - The Pirate Filmes\\Missão Impossivel 3 ToTTi9.mp4",
+            "nome": "Missão: Impossível 3",
+            "ano": 2006,
+            "classificacao": "14",
+            "sinopse": "Ethan Hunt tenta levar uma vida normal ao lado da noiva, mas é puxado de volta quando um traficante de armas sem escrúpulos ameaça tudo o que ele ama."
+        },
+        {
+            "arquivo": "Quadrilogia Missão Impossivel (1996-2011) BDRip 1080p Dublado - The Pirate Filmes\\Missão Impossivel 4 - Protocolo Fantasma ToTTi9.mp4",
+            "nome": "Missão: Impossível - Protocolo Fantasma",
+            "ano": 2011,
+            "classificacao": "12",
+            "sinopse": "Acusada de explodir o Kremlin, a IMF é desativada. Ethan Hunt e uma pequena equipe sem apoio do governo precisam impedir um extremista de iniciar uma guerra nuclear."
+        },
+        {
+            "arquivo": "Quadrilogia Missão Impossivel (1996-2011) BDRip 1080p Dublado - The Pirate Filmes\\Missao.Impossivel.Nacao.Secreta.2015.1080p\\Missao.Impossivel.Nacao.Secreta.2015.1080p.Dual-WOLVERDONFILMES.COM.mkv",
+            "nome": "Missão: Impossível - Nação Secreta",
+            "ano": 2015,
+            "classificacao": "12",
+            "sinopse": "Com a IMF fechada e caçado pela CIA, Ethan Hunt tenta provar a existência do Sindicato, uma organização de ex-agentes treinados para destruir a ordem mundial."
+        },
+        {
+            "arquivo": "Rambo II.A Missão.1985.BRRip.720p.x264.Dual.mkv",
+            "nome": "Rambo II: A Missão",
+            "ano": 1985,
+            "classificacao": "16",
+            "sinopse": "John Rambo sai da prisão para uma missão secreta no Vietnã: fotografar prisioneiros de guerra americanos. Lá descobre que foi mandado para falhar e decide resgatá-los por conta própria."
+        },
+        {
+            "arquivo": "Rodrigo.SantAnna.Im.Here.Im.Queer.2022.PORTUGUESE.1080p.WEBRip.x264-VXT\\Rodrigo.SantAnna.Im.Here.Im.Queer.2022.PORTUGUESE.1080p.WEBRip.x264-VXT.mp4",
+            "nome": "Rodrigo Sant'Anna: I'm Here, I'm Queer",
+            "ano": 2022,
+            "classificacao": "16",
+            "sinopse": "Show de stand-up em que o humorista Rodrigo Sant'Anna conta histórias da infância no subúrbio do Rio, da família e da carreira, com o humor escrachado que o deixou famoso."
+        },
+        {
+            "arquivo": "Shazam!  1080p\\Shazam!.2019.1080p.BluRay.6CH.x264-DUAL.WWW.COMANDOTORRENTS.COM.mkv",
+            "nome": "Shazam!",
+            "ano": 2019,
+            "classificacao": "12",
+            "sinopse": "Billy Batson, um garoto de 14 anos que vive em lares adotivos, ganha de um velho mago o poder de virar um super-herói adulto só de gritar \"Shazam!\". Agora precisa aprender a usar isso antes que um vilão o alcance."
+        },
+        {
+            "arquivo": "Sinais (720p)\\Sinais - .mp4",
+            "nome": "Sinais",
+            "ano": 2002,
+            "classificacao": "12",
+            "sinopse": "Um ex-pastor que perdeu a fé encontra enormes círculos em sua plantação de milho. Enquanto sinais estranhos aparecem pelo mundo, ele tenta proteger os filhos de algo que parece estar chegando."
+        },
+        {
+            "arquivo": "Superman O Retorno (www.ThePirateFilmes.com)\\Superman O Retorno (www.ThePirateFilmes.com).mp4",
+            "nome": "Superman: O Retorno",
+            "ano": 2006,
+            "classificacao": "10",
+            "sinopse": "Depois de cinco anos longe procurando restos de Krypton, Superman volta à Terra e descobre que Lois Lane seguiu a vida e que Lex Luthor tem um novo plano para dominar o mundo."
+        },
+        {
+            "arquivo": "Tango e Cash - Os Vingadores (1989) BDrip 720p Dublado dat2014\\Tango E Cash - Os Vingadores (1989) BDrip 720p Dublado Dat2014.mp4",
+            "nome": "Tango & Cash: Os Vingadores",
+            "ano": 1989,
+            "classificacao": "14",
+            "sinopse": "Dois policiais rivais de Los Angeles, um elegante e outro desleixado, são incriminados por um chefão do crime e precisam fugir da prisão juntos para limpar seus nomes."
+        },
+        {
+            "arquivo": "The.Batman.2022.2160p.x264-Dual Audio 5.1.mkv",
+            "nome": "Batman",
+            "ano": 2022,
+            "classificacao": "14",
+            "sinopse": "No segundo ano como Batman, Bruce Wayne investiga uma série de assassinatos de figurões de Gotham cometidos pelo Charada, que deixa enigmas que levam à corrupção da cidade e à própria família Wayne.",
+            "destaque": true
+        },
+        {
+            "arquivo": "Tô Ryca 2 2022 1080p WEB-DL NACIONAL\\Tô Ryca 2 2022 1080p WEB-DL NACIONAL.mkv",
+            "nome": "Tô Ryca 2",
+            "ano": 2022,
+            "classificacao": "12",
+            "sinopse": "Selminha já é milionária, mas descobre que pode perder a herança. Para manter a fortuna, ela entra numa nova confusão que mistura família, golpe e muita comédia."
+        },
+        {
+            "arquivo": "Top Gun - Ases Indomáveis 1986 REMASTERIZADO 1080p BluRay DUAL 5.1\\Top Gun - Ases Indomáveis 1986 REMASTERIZADO 1080p BluRay DUAL 5.1.mkv",
+            "nome": "Top Gun: Ases Indomáveis",
+            "ano": 1986,
+            "classificacao": "12",
+            "sinopse": "O piloto Maverick, talentoso e imprudente, é enviado à escola de elite da Marinha americana, onde disputa o primeiro lugar com o rival Iceman e se apaixona por uma instrutora."
+        },
+        {
+            "arquivo": "Trilogia Cavaleiro das Trevas 1080p (2005 - 2012) Dual Áudio BluRay 5.1\\Batman - Begins 1080p (2005) Dual Áudio BluRay 5.1 -- By - Lucas Firmo.mkv",
+            "nome": "Batman Begins",
+            "ano": 2005,
+            "classificacao": "12",
+            "sinopse": "Depois de ver os pais assassinados, Bruce Wayne viaja o mundo para entender o crime, treina com a misteriosa Liga das Sombras e volta a Gotham para combatê-lo como Batman."
+        },
+        {
+            "arquivo": "Trilogia Cavaleiro das Trevas 1080p (2005 - 2012) Dual Áudio BluRay 5.1\\Batman - O Cavaleiro das Trevas 1080p (2008) Dual Áudio BluRay 5.1 -- Lucas Firmo.mkv",
+            "nome": "Batman: O Cavaleiro das Trevas",
+            "ano": 2008,
+            "classificacao": "12",
+            "sinopse": "Batman, o tenente Gordon e o promotor Harvey Dent estão vencendo o crime em Gotham, até que o Coringa aparece decidido a provar que qualquer um pode ser corrompido."
+        },
+        {
+            "arquivo": "Trilogia Cavaleiro das Trevas 1080p (2005 - 2012) Dual Áudio BluRay 5.1\\Batman - O Cavaleiro das Trevas Ressurge 1080p (2012) Dual Áudio BluRay 5.1 -- Lucas Firmo.mkv",
+            "nome": "Batman: O Cavaleiro das Trevas Ressurge",
+            "ano": 2012,
+            "classificacao": "12",
+            "sinopse": "Oito anos depois de assumir a culpa pelos crimes de Harvey Dent, um Bruce Wayne recluso volta a vestir a capa quando o terrorista Bane toma Gotham."
+        },
+        {
+            "arquivo": "Trilogia Matrix 1999 - 2003 [1080p] WWW.BLUDV.COM\\Matrix 1999 [1080p] WWW.BLUDV.COM\\Matrix.1999.1080p.BluRay.x264.DUAL-WWW.BLUDV.COM.mkv",
+            "nome": "Matrix",
+            "ano": 1999,
+            "classificacao": "14",
+            "sinopse": "O programador e hacker Neo descobre que o mundo em que vive é uma simulação criada por máquinas e se junta a um grupo de rebeldes liderado por Morpheus para libertar a humanidade."
+        },
+        {
+            "arquivo": "Trilogia Matrix 1999 - 2003 [1080p] WWW.BLUDV.COM\\Matrix Reloaded 2003 [1080p] WWW.BLUDV.COM\\Matrix.Reloaded.2003.1080p.BluRay.x264.DUAL-WWW.BLUDV.COM.mkv",
+            "nome": "Matrix Reloaded",
+            "ano": 2003,
+            "classificacao": "14",
+            "sinopse": "As máquinas estão cavando até Zion, a última cidade humana. Neo, Trinity e Morpheus voltam à Matrix em busca do Arquiteto enquanto o agente Smith se multiplica."
+        },
+        {
+            "arquivo": "Trilogia Matrix 1999 - 2003 [1080p] WWW.BLUDV.COM\\Matrix Revolutions 2003 [1080p] WWW.BLUDV.COM\\Matrix.Revolutions.2003.1080p.BluRay.x264.DUAL-WWW.BLUDV.COM.mkv",
+            "nome": "Matrix Revolutions",
+            "ano": 2003,
+            "classificacao": "14",
+            "sinopse": "Enquanto Zion resiste ao ataque final das máquinas, Neo parte para a cidade delas para tentar encerrar a guerra e enfrentar Smith, que ameaça os dois mundos."
+        },
+        {
+            "arquivo": "True Lies (DubClassica) 1994  720p  Dual AAC.mkv",
+            "nome": "True Lies",
+            "ano": 1994,
+            "classificacao": "14",
+            "sinopse": "Para a família, Harry Tasker é um vendedor de computadores sem graça. Na verdade é um espião do governo, e sua vida dupla vira de cabeça para baixo quando a esposa acaba envolvida numa missão contra terroristas."
+        },
+        {
+            "arquivo": "Uncharted - Fora do Mapa 2022 1080p WEB-DL DUAL 5.1\\Uncharted - Fora do Mapa 2022 WEB-DL 1080p DUAL 5.1.mkv",
+            "nome": "Uncharted: Fora do Mapa",
+            "ano": 2022,
+            "classificacao": "12",
+            "sinopse": "O jovem Nathan Drake é recrutado pelo caçador de tesouros Victor Sullivan para encontrar o ouro perdido da expedição de Fernão de Magalhães, numa corrida contra um milionário sem escrúpulos."
+        },
+        {
+            "arquivo": "Vingadores - Guerra Infinita 2018 [BluRay]\\Vingadores.Guerra.Inifinita.2018.1080p.BluRay.ULTRA.FULL.HD-DUAL.WWW.COMANDOTORRENTS.COM.mkv",
+            "nome": "Vingadores: Guerra Infinita",
+            "ano": 2018,
+            "classificacao": "12",
+            "sinopse": "Thanos está reunindo as seis Joias do Infinito para apagar metade da vida no universo. Os Vingadores e os Guardiões da Galáxia se unem para tentar detê-lo.",
+            "destaque": true
+        },
+        {
+            "arquivo": "X-Men - Fênix Negra  2019\\X-Men.Fênix.Negra.2019.1080p.BluRay.6CH.x265.DUAL-WWW.BLUDV.TV.mkv",
+            "nome": "X-Men: Fênix Negra",
+            "ano": 2019,
+            "classificacao": "12",
+            "sinopse": "Durante um resgate no espaço, Jean Grey é atingida por uma força cósmica que amplia seus poderes e a deixa instável. Os X-Men precisam decidir se a salvam ou se a detêm."
+        },
+        {
+            "arquivo": "X-Men.Dias.de.um.Futuro.Esquecido.2014.1080p.WEB-DL.Dual-WOLVERDONFILMES.COM\\X-Men.Dias.de.um.Futuro.Esquecido.2014.1080p.WEB-DL.Dual-WOLVERDONFILMES.COM.mkv",
+            "nome": "X-Men: Dias de um Futuro Esquecido",
+            "ano": 2014,
+            "classificacao": "12",
+            "sinopse": "Num futuro em que robôs caçam mutantes até a extinção, Wolverine é enviado de volta a 1973 para unir os jovens Xavier e Magneto e impedir o acontecimento que começou a guerra."
+        }
+    ]
+}

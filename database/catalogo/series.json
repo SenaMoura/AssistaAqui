@@ -1,0 +1,21 @@
+{
+    "_aviso": "Sinopses e classificações escritas pelo Claude em 28/11/2026 de memória, sem consultar fonte oficial: revisar a classificação etária no site do ClassInd antes de apresentar. Os nomes dos episódios vêm dos nomes dos arquivos.",
+    "series": [
+        {
+            "nome": "Dragon Ball Z",
+            "tipo": "anime",
+            "ano": 1989,
+            "classificacao": "10",
+            "destaque": true,
+            "sinopse": "Anos depois de vencer o Torneio de Artes Marciais, Goku descobre que é um Saiyajin, um guerreiro de outro planeta. Ao lado do filho Gohan, de Vegeta e dos amigos, ele protege a Terra de inimigos cada vez mais fortes: os Saiyajins, Freeza, os Androides, Cell e Majin Boo.",
+            "temporadas": [
+                { "numero": 1, "manifesto": "C:/AssistaAqui-videos/dragon-ball-z/saga-1/_manifesto.csv", "padrao_episodio": "/^(?<numero>\\d+)\\s*[–-]\\s*(?<nome>.+?)(?:\\s*\\[720p\\])?\\.\\w+$/u" },
+                { "numero": 2, "manifesto": "C:/AssistaAqui-videos/dragon-ball-z/saga-2/_manifesto.csv", "padrao_episodio": "/^(?<numero>\\d+)\\s*[–-]\\s*(?<nome>.+?)(?:\\s*\\[720p\\])?\\.\\w+$/u" },
+                { "numero": 3, "manifesto": "C:/AssistaAqui-videos/dragon-ball-z/saga-4/_manifesto.csv", "padrao_episodio": "/^(?<numero>\\d+)\\s*[–-]\\s*(?<nome>.+?)(?:\\s*\\[720p\\])?\\.\\w+$/u" },
+                { "numero": 4, "manifesto": "C:/AssistaAqui-videos/dragon-ball-z/saga-5/_manifesto.csv", "padrao_episodio": "/^(?<numero>\\d+)\\s*[–-]\\s*(?<nome>.+?)(?:\\s*\\[720p\\])?\\.\\w+$/u" },
+                { "numero": 5, "manifesto": "C:/AssistaAqui-videos/dragon-ball-z/saga-6/_manifesto.csv", "padrao_episodio": "/^(?<numero>\\d+)\\s*[–-]\\s*(?<nome>.+?)(?:\\s*\\[720p\\])?\\.\\w+$/u" },
+                { "numero": 6, "manifesto": "C:/AssistaAqui-videos/dragon-ball-z/saga-7/_manifesto.csv", "padrao_episodio": "/^(?<numero>\\d+)\\s*[–-]\\s*(?<nome>.+?)(?:\\s*\\[720p\\])?\\.\\w+$/u" }
+            ]
+        }
+    ]
+}
